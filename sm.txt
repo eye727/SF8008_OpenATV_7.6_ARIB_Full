@@ -10,6 +10,7 @@ SF8008_OpenATV_7.6_ARIB_Full_Recovery_r1.arib15-r2.run
 SF8008_OpenATV_7.6_ARIB_Full_Recovery_r1.arib15-r2.run.sha256
 把上面2个文件上传到E2机的tmp目录
 
+SHA-256	f4193b7351bd0a466437322b8c3c498125518ec03afbbe0117d6a58ff956beed
 
 
 
