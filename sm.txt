@@ -1,0 +1,36 @@
+说明
+
+需要OpenATV_7.6系统
+(已测试SF8008机子，要使用原官方自带皮肤）其他机子未测试。
+
+------------------------------------------------------------------
+
+
+SF8008_OpenATV_7.6_ARIB_Full_Recovery_r1.arib15-r2.run
+SF8008_OpenATV_7.6_ARIB_Full_Recovery_r1.arib15-r2.run.sha256
+把上面2个文件上传到E2机的tmp目录
+
+
+
+
+安装命令：
+
+cd /tmp
+sha256sum -c SF8008_OpenATV_7.6_ARIB_Full_Recovery_r1.arib15-r2.run.sha256
+chmod 755 SF8008_OpenATV_7.6_ARIB_Full_Recovery_r1.arib15-r2.run
+./SF8008_OpenATV_7.6_ARIB_Full_Recovery_r1.arib15-r2.run --verify
+./SF8008_OpenATV_7.6_ARIB_Full_Recovery_r1.arib15-r2.run --preflight
+./SF8008_OpenATV_7.6_ARIB_Full_Recovery_r1.arib15-r2.run
+
+
+
+
+----------------------------------------------------------------
+安装前删除EPG缓存
+删除124128所有频道（收藏夹那边频道不要不要不要删除）然后重新扫台
+
+安装完成后，保持直收日本频道至少约 60 秒，让 EPG 重新生成
+
+
+
+---------------------------------------------------------------。
